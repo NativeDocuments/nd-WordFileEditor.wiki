@@ -10,7 +10,8 @@ For example:
 
 returns a JSON object with the following structure:
 
-```{
+```
+{
     "styles": {
     },
     "fonts": {
@@ -22,7 +23,8 @@ returns a JSON object with the following structure:
     },
     "lists": {
     }
-}```
+}
+```
 
 
 ## Styles
