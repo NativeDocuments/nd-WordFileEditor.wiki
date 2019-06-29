@@ -3,7 +3,7 @@ NDAPI.getStyleSheet gives you access to the styles, fonts, and lists known to th
 For example:
 
 ```
-        const stlyeSheet=NDAPI.getStyleSheet(function(styleSheet) {
+        const styleSheet=NDAPI.getStyleSheet(function(styleSheet) {
             console.log(JSON.stringify(styleSheet, null, 4));
         });
 ```
