@@ -24,7 +24,7 @@ For convenience and simplicity, the lists object contains the concrete lists, fu
 
 ## What does a list definition look like?
 
-In WordprocessingML a list has up to 9 levels.  Each list object contains a lvl object giving the values for these 9 levels.  Here is a typical lvl entry:
+In WordprocessingML a list has up to 9 levels.  Each list object contains a lvl object containing an array giving the values for these 9 levels.  Here is a typical lvl array entry:
 
 ```
                 {
