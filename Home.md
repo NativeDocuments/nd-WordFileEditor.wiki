@@ -13,7 +13,7 @@ Running this project starts a proxy which forwards all requests to the specified
 
 When you are ready to install your own server, you can easily do so using:
 
-* [Docker](Docker), or
+* [our Docker instructions](Docker), or
 * an AWS cluster (ECS), using our CloudFormation template.  To get the CloudFormation template, please raise a request at https://helpdesk.nativedocuments.com/
 
 
